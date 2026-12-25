@@ -1,3 +1,4 @@
+yam1
 name: Manual Check
 
 on:
@@ -7,5 +8,5 @@ jobs:
   placeholder:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Waiting for source files"
-        Execution failed: Auto couldn't pick a model.background: 
+      - name: Waiting for source files
+        run: echo "Waiting for source files"
