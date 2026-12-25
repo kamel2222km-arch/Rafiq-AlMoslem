@@ -1,0 +1,11 @@
+name: Manual Check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Waiting for source files"
+        Execution failed: Auto couldn't pick a model.background: 
